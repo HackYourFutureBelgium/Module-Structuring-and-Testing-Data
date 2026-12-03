@@ -1,5 +1,9 @@
 const cardNumber = 4533787178994213;
-const last4Digits = cardNumber.slice(-4);
+const last4Digits = String(cardNumber).slice(-4);
+console.log(last4Digits);
+// Prediction: slice does not work on numbers, only on strings.
+// The error was "cardNumber.slice is not a function" because cardNumber is a number.
+// I used String() to change the number into a string, then slice(-4) gets the last 4 digits.
 
 // The last4Digits variable should store the last 4 digits of cardNumber
 // However, the code isn't working

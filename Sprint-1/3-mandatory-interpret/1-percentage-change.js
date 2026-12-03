@@ -1,8 +1,8 @@
 let carPrice = "10,000";
 let priceAfterOneYear = "8,543";
 
-carPrice = Number(carPrice.replaceAll(",", ""));
-priceAfterOneYear = Number(priceAfterOneYear.replaceAll("," ""));
+carPrice = Number(carPrice.replaceAll(",",""));
+priceAfterOneYear = Number(priceAfterOneYear.replaceAll("," ,""));
 
 const priceDifference = carPrice - priceAfterOneYear;
 const percentageChange = (priceDifference / carPrice) * 100;
@@ -20,3 +20,9 @@ console.log(`The percentage change is ${percentageChange}`);
 // d) Identify all the lines that are variable declarations
 
 // e) Describe what the expression Number(carPrice.replaceAll(",","")) is doing - what is the purpose of this expression?
+
+// a) There are 5 function calls: line 4 (Number and replaceAll), line 5 (Number and replaceAll), line 10 (console.log).
+// b) The error was on line 5. A comma was missing between "," and "" inside replaceAll. I added the comma.
+// c) Variable reassignment: lines 4 and 5, because carPrice and priceAfterOneYear already exist and get a new value.
+// d) Variable declarations: lines 1, 2, 7 and 8, because they use let or const.
+// e) replaceAll(",", "") removes the commas, so "10,000" becomes "10000". Then Number() changes the text into a number, so we can do maths with it.
