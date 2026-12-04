@@ -25,6 +25,9 @@ console.log(`The percentage change is ${percentageChange}`);
 // To fix this problem, add the missing comma so that the line reads: priceAfterOneYear = Number(priceAfterOneYear.replaceAll(",", "")).
 
 // c) Identify all the lines that are variable reassignment statements
+// There are 2 variable reassignment statements:
+// Line 4: carPrice = Number(carPrice.replaceAll(",", ""));
+// Line 5: priceAfterOneYear = Number(priceAfterOneYear.replaceAll(",", ""));
 
 // d) Identify all the lines that are variable declarations
 
