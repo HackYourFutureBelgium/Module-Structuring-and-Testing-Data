@@ -3,18 +3,22 @@
 
 // this function should square any number but instead we're going to get an error
 
-// =============> write your prediction of the error here
+// Error because using a number as a parameter
 
 function square(3) {
     return num * num;
 }
 
-// =============> write the error message here
+// SyntaxError: Unexpected number
 
-// =============> explain this error message here
+// The error occurs because the parameter name in the function definition is a number (3), which is not valid syntax. 
+// Function parameters must be valid identifiers (variable names), not literal values like numbers.
 
 // Finally, correct the code to fix the problem
 
-// =============> write your new code here
+// Fixed code:
+function square(num) {
+    return num * num;
+}
 
 
