@@ -30,7 +30,10 @@ console.log(formatTimeDisplay(61)); // 00:01:01
 // 00
 
 // d) What is the value assigned to num when pad is called for the last time in this program?  Explain your answer
-// =============> write your answer here
+// 1 because the last time pad is called, it is called with the value of remainingSeconds.
+// which is 1 when formatTimeDisplay is called with an input of 61.
 
 // e) What is the return value assigned to num when pad is called for the last time in this program?  Explain your answer
-// =============> write your answer here
+// 01 because the last time pad is called, it is called with the value of remainingSeconds.
+// which is 1 when formatTimeDisplay is called with an input of 61.
+// The pad function pads the number 1 with a leading zero, resulting in "01".
