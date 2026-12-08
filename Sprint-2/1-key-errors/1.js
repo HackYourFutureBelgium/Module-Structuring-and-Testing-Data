@@ -1,7 +1,8 @@
 // Predict and explain first...
 
 // Why will an error occur when this program runs?
-// =============> write your prediction here
+// variable decimalNumber is declared twice using const within the same function scope.
+// Another problem is that decimalNumber is being accessed outside the function where it was declared.
 
 // Try playing computer with the example to work out what is going on
 
@@ -14,7 +15,17 @@ function convertToPercentage(decimalNumber) {
 
 console.log(decimalNumber);
 
-// =============> write your explanation here
+// Two issues:
+// decimalNumber is already declared as a function parameter. Declaring it again using const causes a SyntaxError.
+// console.log(decimalNumber) tries to access decimalNumber outside the function.
 
 // Finally, correct the code to fix the problem
-// =============> write your new code here
+// Fixed code:
+
+function convertToPercentage(decimalNumber) {
+  const percentage = `${decimalNumber * 100}%`;
+
+  return percentage;
+}
+
+console.log(convertToPercentage(0.5));
