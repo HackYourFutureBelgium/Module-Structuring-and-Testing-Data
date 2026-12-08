@@ -1,5 +1,5 @@
 // Predict and explain first...
-//  =============> write your prediction here
+// I predict that the function will produce an error because the variable str is declared twice using let within the same function scope.
 
 // call the function capitalise with a string input
 // interpret the error message and figure out why an error is occurring
