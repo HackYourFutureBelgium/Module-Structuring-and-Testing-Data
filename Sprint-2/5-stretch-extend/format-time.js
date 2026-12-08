@@ -4,12 +4,13 @@
 
 function formatAs12HourClock(time) {
   const hours = Number(time.slice(0, 2));
+  const minutes = time.slice(3, 5);
 
   if (hours >= 12) {
     if (hours === 12) {
       return `${time} pm`;
     }
-    return `${String(hours - 12).padStart(2, "0")}:00 pm`;
+    return `${String(hours - 12).padStart(2, "0")}:${minutes} pm`;
   }
 
   if (hours === 0) {
@@ -33,7 +34,7 @@ console.assert(
   `current output: ${currentOutput2}, target output: ${targetOutput2}`
 );
 
-console.log(formatAs12HourClock("00:00"));
-console.log(formatAs12HourClock("08:00"));
-console.log(formatAs12HourClock("12:00"));
-console.log(formatAs12HourClock("15:00"));
+console.assert(formatAs12HourClock("00:00") === "12:00 am");
+console.assert(formatAs12HourClock("12:00") === "12:00 pm");
+console.assert(formatAs12HourClock("15:30") === "03:30 pm");
+console.assert(formatAs12HourClock("23:45") === "11:45 pm");
