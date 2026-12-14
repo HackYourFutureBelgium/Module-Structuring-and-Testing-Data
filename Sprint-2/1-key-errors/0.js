@@ -5,10 +5,10 @@
 // interpret the error message and figure out why an error is occurring
 // SyntaxError: Identifier 'str' has already been declared
 
-function capitalise(str) {
-  let str = `${str[0].toUpperCase()}${str.slice(1)}`;
-  return str;
-}
+// function capitalise(str) {
+//  let str = `${str[0].toUpperCase()}${str.slice(1)}`;
+//  return str;
+//}
 
 // JavaScript does not allow declaration of the same variable twice in the same scope using let.
 // To fix the error, we can either rename the second variable or remove the declaration of the second variable and just assign a new value to the existing variable.
